@@ -1,12 +1,12 @@
 {
   "rules": {
     "access": {
-      ".read": "auth != null && auth.token.email_verified == true && auth.token.email.toLowerCase() == 'iliasparaskevas3@gmail.com'",
-      ".write": "auth != null && auth.token.email_verified == true && auth.token.email.toLowerCase() == 'iliasparaskevas3@gmail.com'"
+      ".read": "auth != null && auth.token.email_verified == true && auth.token.email.toLowerCase() == 'nandimmhd09@gmail.com'",
+      ".write": "auth != null && auth.token.email_verified == true && auth.token.email.toLowerCase() == 'nandimmhd09@gmail.com'"
     },
     "presence": {
       "$museum": {
-        ".read": "auth != null && auth.token.email_verified == true && (root.child('access').child(auth.token.email.toLowerCase().replace('.', ',')).child($museum).val() == true || auth.token.email.toLowerCase() == 'iliasparaskevas3@gmail.com')",
+        ".read": "auth != null && auth.token.email_verified == true && (root.child('access').child(auth.token.email.toLowerCase().replace('.', ',')).child($museum).val() == true || auth.token.email.toLowerCase() == 'nandimmhd09@gmail.com')",
         "$uid": {
           ".write": "auth != null && auth.uid == $uid && auth.token.email_verified == true && root.child('access').child(auth.token.email.toLowerCase().replace('.', ',')).child($museum).val() == true",
           ".validate": "newData.hasChildren(['name', 'look', 'x', 'z', 'f', 's', 't'])",
@@ -51,8 +51,8 @@
     },
     "hunt": {
       "$museum": {
-        ".read": "(auth != null && auth.token.email_verified == true && root.child('access').child(auth.token.email.toLowerCase().replace('.', ',')).child($museum).val() == true) || (auth != null && auth.token.email_verified == true && auth.token.email.toLowerCase() == 'iliasparaskevas3@gmail.com')",
-        ".write": "auth != null && auth.token.email_verified == true && auth.token.email.toLowerCase() == 'iliasparaskevas3@gmail.com'",
+        ".read": "(auth != null && auth.token.email_verified == true && root.child('access').child(auth.token.email.toLowerCase().replace('.', ',')).child($museum).val() == true) || (auth != null && auth.token.email_verified == true && auth.token.email.toLowerCase() == 'nandimmhd09@gmail.com')",
+        ".write": "auth != null && auth.token.email_verified == true && auth.token.email.toLowerCase() == 'nandimmhd09@gmail.com'",
         "$key": {
           ".write": "auth != null && auth.token.email_verified == true && root.child('access').child(auth.token.email.toLowerCase().replace('.', ',')).child($museum).val() == true && !data.exists()",
           ".validate": "newData.hasChildren(['by', 't'])",

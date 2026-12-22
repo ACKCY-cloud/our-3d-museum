@@ -25,7 +25,7 @@ service cloud.firestore {
 
     // The curator. Keep this list in sync with src/firebase-config.js and database.rules.json.
     function isAdmin() {
-      return signedIn() && myEmail() in ['iliasparaskevas3@gmail.com'];
+      return signedIn() && myEmail() in ['nandimmhd09@gmail.com'];
     }
 
     // A guest of this museum: their email's access document lists it.

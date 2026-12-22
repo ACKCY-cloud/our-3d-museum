@@ -1,20 +1,21 @@
-/**
- * Firebase project settings.
- *
- * These values are public by design (every website using Firebase ships them);
- * what protects the photos are the security rules in firestore.rules and
- * database.rules.json, which run on Google's servers.
- */
-export const FIREBASE_CONFIG = {
-  apiKey: 'AIzaSyCz8hz37GOOqVnOqFlugw4hyac88LN58sk',
-  authDomain: 'our-museum-iliaspa.firebaseapp.com',
-  databaseURL: 'https://our-museum-iliaspa-default-rtdb.europe-west1.firebasedatabase.app',
-  projectId: 'our-museum-iliaspa',
-  appId: '1:530227910980:web:985a49465c0fecad0e9f11',
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDfrJQrRCfUo7RNo_Z0CIOc4KRAXqxqbSo",
+  authDomain: "our-museum-5ced6.firebaseapp.com",
+  projectId: "our-museum-5ced6",
+  storageBucket: "our-museum-5ced6.firebasestorage.app",
+  messagingSenderId: "1000984091902",
+  appId: "1:1000984091902:web:a529530391e9c37af719af",
+  measurementId: "G-SMWY010X91"
 };
 
-/**
- * Who can open /admin. If you change this, change it in firestore.rules and
- * database.rules.json too, then run `npm run deploy:rules`.
- */
-export const ADMIN_EMAILS = ['iliasparaskevas3@gmail.com'];
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
