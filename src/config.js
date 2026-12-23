@@ -98,7 +98,7 @@ Every line break you type shows up here, too.`,
   avatar: {
     // 'procedural' = the built-in cute character made of simple shapes.
     // 'glb'        = your own model (e.g. from Mixamo) — see README → "Use your own avatar".
-    type: 'glb',
+    type: 'procedural',
     colors: {
       skin: '#f5cfb6',
       hair: '#4a3026',

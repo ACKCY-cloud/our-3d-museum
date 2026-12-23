@@ -134,7 +134,15 @@ export function defaultLook() {
   const look = Object.fromEntries(FIELDS.map((f) => [f, LOOK_OPTIONS[f][0]]));
   return {
     ...look,
-    height: 1, headSize: 1, skin: LOOK_OPTIONS.skin[2], hair: LOOK_OPTIONS.hair[1], pattern: 'heart',
+    // Default visitor look: a clean anime-inspired boy outfit. The built-in
+    // rig keeps the museum's full body and couple emotes working.
+    body: 'guy', build: 'regular', height: 1, headSize: 1.06,
+    skin: LOOK_OPTIONS.skin[2], eyeShape: 'anime', eyes: '#2a1d18',
+    brows: 'natural', mouth: 'smile', cheeks: 'none',
+    hairStyle: 'curtains', hair: '#171717',
+    top: 'shirt', topColor: '#171717', pattern: 'plain', accent: '#f4f1ec',
+    bottom: 'jeans', bottomColor: '#3e6fa8',
+    shoeStyle: 'sneakers', shoes: '#171717',
   };
 }
 
