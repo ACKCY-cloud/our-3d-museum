@@ -108,7 +108,7 @@ Every line break you type shows up here, too.`,
       blush: '#ff8fa3',
     },
     glb: {
-      url: 'models/boy.glb, // put the file in public/models/
+      url: 'models/chibi-anime-schoolboy.glb',    // put the file in public/models/
       height: 1.25, // model is scaled to this height in metres
       idleClip: 'idle', // animation names inside the .glb (case-insensitive, partial match)
       walkClip: 'walk',
