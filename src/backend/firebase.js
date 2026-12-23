@@ -26,8 +26,8 @@ export const auth = getAuth(app);
 if (USING_EMULATORS) connectAuthEmulator(auth, `http://${EMULATOR_HOST}:9099`, { disableWarnings: true });
 
 export function isAdminEmail(email) {
-  return Boolean(email) && ADMIN_EMAILS.includes(email.toLowerCase());
-}
+  return Boolean(email) && ADMIN_EMAILS.map(e => e.toLowerCase()).includes(email.toLowerCase());
+}   
 
 /** Calls back with the signed-in user (or null) now and whenever it changes. */
 export function watchUser(callback) {
