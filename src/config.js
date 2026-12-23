@@ -98,7 +98,7 @@ Every line break you type shows up here, too.`,
   avatar: {
     // 'procedural' = the built-in cute character made of simple shapes.
     // 'glb'        = your own model (e.g. from Mixamo) — see README → "Use your own avatar".
-    type: 'procedural',
+    type: 'glb',
     colors: {
       skin: '#f5cfb6',
       hair: '#4a3026',
@@ -108,7 +108,7 @@ Every line break you type shows up here, too.`,
       blush: '#ff8fa3',
     },
     glb: {
-      url: 'models/avatar.glb', // put the file in public/models/
+      url: 'models/boy.glb, // put the file in public/models/
       height: 1.25, // model is scaled to this height in metres
       idleClip: 'idle', // animation names inside the .glb (case-insensitive, partial match)
       walkClip: 'walk',
