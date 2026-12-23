@@ -8,4 +8,4 @@ export const FIREBASE_CONFIG = {
   measurementId: "G-SMWY010X91"
 };
 
-export const ADMIN_EMAILS = ["nandimmhd09@gmail.com"];   
+export const ADMIN_EMAILS = ['some@email.com'];     
